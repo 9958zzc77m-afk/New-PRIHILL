@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title></title>
+	<meta name="generator" content="LibreOffice 26.2.3.2 (Linux)"/>
+	<meta name="created" content="00:00:00"/>
+	<meta name="changed" content="00:00:00"/>
+	<style type="text/css">
+		@page { size: 8.27in 11.69in; margin: 0.79in }
+		p { margin-bottom: 0.1in; line-height: 115%; background: transparent }
+		pre { font-size: 10pt; font-family: "Liberation Mono", monospace; background: transparent }
+	</style>
+</head>
+<body lang="en-US" link="#000080" vlink="#800000" dir="ltr"><pre>Phone web code
+
+&lt;!DOCTYPE html&gt;
+
+&lt;html class=&quot;dark&quot; lang=&quot;en&quot;&gt;&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;/&gt;
+&lt;meta content=&quot;width=device-width, initial-scale=1.0&quot; name=&quot;viewport&quot;/&gt;
+&lt;script src=&quot;https://cdn.tailwindcss.com?plugins=forms,container-queries&quot;&gt;&lt;/script&gt;
+&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&amp;amp;family=Inter:wght@400;500;700&amp;amp;display=swap&quot; rel=&quot;stylesheet&quot;/&gt;
+&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;amp;display=swap&quot; rel=&quot;stylesheet&quot;/&gt;
+&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;amp;display=swap&quot; rel=&quot;stylesheet&quot;/&gt;
+&lt;script id=&quot;tailwind-config&quot;&gt;
+      tailwind.config = {
+        darkMode: &quot;class&quot;,
+        theme: {
+          extend: {
+            &quot;colors&quot;: {
+                &quot;surface-variant&quot;: &quot;#353535&quot;,
+                &quot;tertiary-fixed&quot;: &quot;#e6e1df&quot;,
+                &quot;on-tertiary-fixed-variant&quot;: &quot;#484645&quot;,
+                &quot;inverse-on-surface&quot;: &quot;#313030&quot;,
+                &quot;primary-fixed-dim&quot;: &quot;#c9c6c5&quot;,
+                &quot;on-surface-variant&quot;: &quot;#c4c7c7&quot;,
+                &quot;secondary-fixed&quot;: &quot;#e2e2e2&quot;,
+                &quot;surface-container-lowest&quot;: &quot;#0e0e0e&quot;,
+                &quot;primary-container&quot;: &quot;#0a0a0a&quot;,
+                &quot;on-error&quot;: &quot;#690005&quot;,
+                &quot;tertiary-fixed-dim&quot;: &quot;#cac6c3&quot;,
+                &quot;surface-tint&quot;: &quot;#c9c6c5&quot;,
+                &quot;surface-container&quot;: &quot;#20201f&quot;,
+                &quot;on-primary&quot;: &quot;#313030&quot;,
+                &quot;inverse-primary&quot;: &quot;#5f5e5e&quot;,
+                &quot;primary-fixed&quot;: &quot;#e5e2e1&quot;,
+                &quot;on-primary-fixed-variant&quot;: &quot;#474646&quot;,
+                &quot;surface-dim&quot;: &quot;#131313&quot;,
+                &quot;secondary-container&quot;: &quot;#454747&quot;,
+                &quot;primary&quot;: &quot;#c9c6c5&quot;,
+                &quot;on-tertiary-fixed&quot;: &quot;#1d1b1a&quot;,
+                &quot;secondary&quot;: &quot;#c6c6c7&quot;,
+                &quot;on-primary-fixed&quot;: &quot;#1c1b1b&quot;,
+                &quot;outline-variant&quot;: &quot;#444748&quot;,
+                &quot;on-tertiary&quot;: &quot;#32302f&quot;,
+                &quot;surface-container-high&quot;: &quot;#2a2a2a&quot;,
+                &quot;on-secondary-container&quot;: &quot;#b4b5b5&quot;,
+                &quot;inverse-surface&quot;: &quot;#e5e2e1&quot;,
+                &quot;on-primary-container&quot;: &quot;#7b7979&quot;,
+                &quot;surface-bright&quot;: &quot;#393939&quot;,
+                &quot;surface&quot;: &quot;#131313&quot;,
+                &quot;tertiary-container&quot;: &quot;#0b0a09&quot;,
+                &quot;surface-container-highest&quot;: &quot;#353535&quot;,
+                &quot;on-surface&quot;: &quot;#e5e2e1&quot;,
+                &quot;on-tertiary-container&quot;: &quot;#7c7977&quot;,
+                &quot;outline&quot;: &quot;#8e9192&quot;,
+                &quot;error-container&quot;: &quot;#93000a&quot;,
+                &quot;on-secondary-fixed&quot;: &quot;#1a1c1c&quot;,
+                &quot;on-error-container&quot;: &quot;#ffdad6&quot;,
+                &quot;on-secondary-fixed-variant&quot;: &quot;#454747&quot;,
+                &quot;tertiary&quot;: &quot;#cac6c3&quot;,
+                &quot;surface-container-low&quot;: &quot;#1c1b1b&quot;,
+                &quot;secondary-fixed-dim&quot;: &quot;#c6c6c7&quot;,
+                &quot;on-secondary&quot;: &quot;#2f3131&quot;,
+                &quot;on-background&quot;: &quot;#e5e2e1&quot;,
+                &quot;error&quot;: &quot;#ffb4ab&quot;,
+                &quot;background&quot;: &quot;#131313&quot;
+            },
+            &quot;borderRadius&quot;: {
+                &quot;DEFAULT&quot;: &quot;0.125rem&quot;,
+                &quot;lg&quot;: &quot;0.25rem&quot;,
+                &quot;xl&quot;: &quot;0.5rem&quot;,
+                &quot;full&quot;: &quot;0.75rem&quot;
+            },
+            &quot;spacing&quot;: {
+                &quot;margin-mobile&quot;: &quot;20px&quot;,
+                &quot;gutter&quot;: &quot;16px&quot;,
+                &quot;margin-desktop&quot;: &quot;64px&quot;,
+                &quot;base&quot;: &quot;8px&quot;,
+                &quot;section-gap&quot;: &quot;120px&quot;
+            },
+            &quot;fontFamily&quot;: {
+                &quot;headline-md&quot;: [&quot;Sora&quot;],
+                &quot;headline-lg&quot;: [&quot;Sora&quot;],
+                &quot;label-bold&quot;: [&quot;Inter&quot;],
+                &quot;headline-lg-mobile&quot;: [&quot;Sora&quot;],
+                &quot;label-sm&quot;: [&quot;Inter&quot;],
+                &quot;body-md&quot;: [&quot;Inter&quot;],
+                &quot;headline-xl&quot;: [&quot;Sora&quot;],
+                &quot;body-lg&quot;: [&quot;Inter&quot;]
+            },
+            &quot;fontSize&quot;: {
+                &quot;headline-md&quot;: [&quot;24px&quot;, {&quot;lineHeight&quot;: &quot;32px&quot;, &quot;letterSpacing&quot;: &quot;0em&quot;, &quot;fontWeight&quot;: &quot;600&quot;}],
+                &quot;headline-lg&quot;: [&quot;40px&quot;, {&quot;lineHeight&quot;: &quot;48px&quot;, &quot;letterSpacing&quot;: &quot;-0.02em&quot;, &quot;fontWeight&quot;: &quot;700&quot;}],
+                &quot;label-bold&quot;: [&quot;12px&quot;, {&quot;lineHeight&quot;: &quot;16px&quot;, &quot;letterSpacing&quot;: &quot;0.1em&quot;, &quot;fontWeight&quot;: &quot;700&quot;}],
+                &quot;headline-lg-mobile&quot;: [&quot;32px&quot;, {&quot;lineHeight&quot;: &quot;40px&quot;, &quot;letterSpacing&quot;: &quot;-0.02em&quot;, &quot;fontWeight&quot;: &quot;700&quot;}],
+                &quot;label-sm&quot;: [&quot;12px&quot;, {&quot;lineHeight&quot;: &quot;16px&quot;, &quot;fontWeight&quot;: &quot;500&quot;}],
+                &quot;body-md&quot;: [&quot;16px&quot;, {&quot;lineHeight&quot;: &quot;24px&quot;, &quot;fontWeight&quot;: &quot;400&quot;}],
+                &quot;headline-xl&quot;: [&quot;64px&quot;, {&quot;lineHeight&quot;: &quot;72px&quot;, &quot;letterSpacing&quot;: &quot;-0.04em&quot;, &quot;fontWeight&quot;: &quot;800&quot;}],
+                &quot;body-lg&quot;: [&quot;18px&quot;, {&quot;lineHeight&quot;: &quot;28px&quot;, &quot;fontWeight&quot;: &quot;400&quot;}]
+            }
+          },
+        },
+      }
+    &lt;/script&gt;
+&lt;style&gt;
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+            -webkit-font-smoothing: antialiased;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    &lt;/style&gt;
+&lt;style&gt;
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  &lt;/style&gt;
+  &lt;/head&gt;
+&lt;body class=&quot;font-body-md text-body-md bg-background text-on-background&quot;&gt;
+&lt;!-- TopNavBar --&gt;
+&lt;header class=&quot;w-full top-0 sticky z-50 bg-background border-b border-outline-variant transition-all duration-200&quot;&gt;
+&lt;div class=&quot;flex justify-between items-center w-full px-margin-mobile py-base max-w-full mx-auto&quot;&gt;
+&lt;h1 class=&quot;font-headline-lg-mobile text-headline-lg-mobile font-bold tracking-tighter text-on-background&quot;&gt;PRIHILL&lt;/h1&gt;
+&lt;div class=&quot;flex items-center gap-gutter&quot;&gt;
+&lt;button class=&quot;transition-all duration-200 active:opacity-70 flex items-center&quot;&gt;
+&lt;span class=&quot;material-symbols-outlined text-on-background&quot;&gt;shopping_bag&lt;/span&gt;
+&lt;/button&gt;
+&lt;button class=&quot;transition-all duration-200 active:opacity-70 flex items-center&quot;&gt;
+&lt;span class=&quot;material-symbols-outlined text-on-background&quot;&gt;person&lt;/span&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/header&gt;
+&lt;main&gt;
+&lt;!-- Hero Section --&gt;
+&lt;section class=&quot;relative w-full h-[751px] overflow-hidden&quot;&gt;
+&lt;img class=&quot;absolute inset-0 w-full h-full object-cover grayscale brightness-75&quot; data-alt=&quot;A moody, high-contrast urban street scene in Prishtina at night, featuring a central figure in oversized minimalist streetwear. The lighting is cinematic with sharp shadows and subtle electric blue highlights against deep black architecture. The visual style is premium, architectural, and unapologetically modern, reflecting a quiet luxury subculture.&quot; src=&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuAo3aAciOV6p9_D2JDX6BuJbR1RxHnzkIgnvTrfXjVdT3-LnieGspMYxElF3COGLmcl0aeRFsv9Bd7s42Nb2xLwn-FMM7mnP5B1Omq5EyZEi08cppaY1zjTXTpqsMKJUU3e6FYHy54-yOCGjoIZK2lkBPYbZSmxH0QMli9NUE5ltpa1ze4GTEJcXzshpndFiiIwN6_H08nts9mBCqamWojHY9L_Uo77aODp7NVs0S7rnIinI3QglJlfZOZjq7S0Poz1cS6Y3eYDJMg&quot;/&gt;
+&lt;div class=&quot;absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent&quot;&gt;&lt;/div&gt;
+&lt;div class=&quot;absolute bottom-0 left-0 w-full p-margin-mobile flex flex-col gap-base&quot;&gt;
+&lt;span class=&quot;font-label-bold text-label-bold uppercase tracking-widest text-primary&quot;&gt;Limited Drop 04&lt;/span&gt;
+&lt;h2 class=&quot;font-headline-xl text-headline-lg-mobile text-on-background leading-none max-w-[80%] uppercase&quot;&gt;Urbane Soul.&lt;/h2&gt;
+&lt;p class=&quot;font-body-md text-body-md text-on-surface-variant max-w-[90%] mt-2&quot;&gt;Engineered for the rhythms of Prishtina. Authentic streetwear crafted with architectural precision.&lt;/p&gt;
+&lt;div class=&quot;mt-base&quot;&gt;
+&lt;button class=&quot;w-full bg-on-background text-background font-label-bold text-label-bold py-4 uppercase tracking-widest transition-all duration-300 active:scale-[0.98]&quot;&gt;
+                        Shop the Drop
+                    &lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;!-- Collections Gallery --&gt;
+&lt;section class=&quot;px-margin-mobile py-section-gap flex flex-col gap-gutter&quot;&gt;
+&lt;div class=&quot;flex justify-between items-end border-b border-outline-variant pb-base&quot;&gt;
+&lt;h3 class=&quot;font-headline-md text-headline-md uppercase&quot;&gt;Collections&lt;/h3&gt;
+&lt;span class=&quot;font-label-bold text-label-bold text-primary&quot;&gt;View All&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex flex-col gap-12 mt-base&quot;&gt;
+&lt;!-- Item 1 --&gt;
+&lt;div class=&quot;flex flex-col gap-4 group&quot;&gt;
+&lt;div class=&quot;aspect-[4/5] overflow-hidden border border-outline-variant&quot;&gt;
+&lt;img class=&quot;w-full h-full object-cover grayscale transition-transform duration-700 group-hover:scale-105&quot; data-alt=&quot;Close-up detail of a heavy-knit black textile with technical white stitching. The image highlights the premium texture and architectural construction of a luxury streetwear garment. High-contrast lighting emphasizes the rhythmic energy and tactile quality of the fabric in an editorial, minimalist aesthetic.&quot; src=&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuAT0zQwy7nnmUtPzwyYT6tSOgIT4qNXXzQIc0Mk7fCVFPgvT9TFL-ipY7wY30jJW7EiNlTAUtTGEeoZQ80eQkpA6Zz4RG8wbEBEoWMYdBHXPIG-XNWMU1OAa_IdOzKPjq1jFkUeumpTh_ke_gn6ENE_i8abBZKzrF0lwr0kP26ucciptFHAOU-edjcorLRMxWL8mUY9SxE44wEhYGc7pVmUlNZCx8Fkquc3eVPd1b108FH1FG5Ru_DSi07GtecnKKhV-iNM_lm9C88&quot;/&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex justify-between items-start&quot;&gt;
+&lt;div class=&quot;flex flex-col&quot;&gt;
+&lt;span class=&quot;font-label-bold text-label-bold uppercase tracking-widest text-on-background&quot;&gt;Kulla Series&lt;/span&gt;
+&lt;span class=&quot;font-body-md text-body-md text-on-surface-variant&quot;&gt;Winter 2024&lt;/span&gt;
+&lt;/div&gt;
+&lt;span class=&quot;font-label-bold text-label-bold&quot;&gt;€120.00&lt;/span&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- Item 2 --&gt;
+&lt;div class=&quot;flex flex-col gap-4 group&quot;&gt;
+&lt;div class=&quot;aspect-[4/5] overflow-hidden border border-outline-variant&quot;&gt;
+&lt;img class=&quot;w-full h-full object-cover grayscale transition-transform duration-700 group-hover:scale-105&quot; data-alt=&quot;A minimalist overhead shot of high-end accessories laid out on a dark concrete surface. The collection includes a sleek black leather bag and technical eyewear. The composition is rigorous and grid-based, using negative space to emphasize a quiet luxury streetwear aesthetic with a visceral, urban undertone.&quot; src=&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuBDwhjN5W8QSbLUwaorb0RYYBnRcYtlggfyG55WMlX0WqVJlhOAuIu5De7gV4WigvwNrEHd9gLcjH0mikL7A_xR76mWxesKCYca0SC6_uETpmiM1TW-bO2gbVXLzzoLxiZ8wn_4N5nfBywi52YLevpPd60as3CY5gLTqnB4YWXEEG2cDyYFHwLOkL0jYBrOG8YbWqTruOgyrN9UeHhIDhM9XLrgBCUbP3O_8OhVtOA_gATAM9aVtNO_wm1FO7gXrAp0fX2OirBUP_Q&quot;/&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex justify-between items-start&quot;&gt;
+&lt;div class=&quot;flex flex-col&quot;&gt;
+&lt;span class=&quot;font-label-bold text-label-bold uppercase tracking-widest text-on-background&quot;&gt;Concrete Pulse&lt;/span&gt;
+&lt;span class=&quot;font-body-md text-body-md text-on-surface-variant&quot;&gt;Permanent&lt;/span&gt;
+&lt;/div&gt;
+&lt;span class=&quot;font-label-bold text-label-bold&quot;&gt;€85.00&lt;/span&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;!-- Heritage Section: The Roots of Prishtina --&gt;
+&lt;section class=&quot;bg-surface-container px-margin-mobile py-section-gap overflow-hidden relative&quot;&gt;
+&lt;div class=&quot;absolute top-0 right-0 opacity-10 pointer-events-none&quot;&gt;
+&lt;span class=&quot;font-headline-xl text-[120px] font-extrabold rotate-90 inline-block uppercase tracking-tighter&quot;&gt;PRISHTINA&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;relative z-10 flex flex-col gap-8&quot;&gt;
+&lt;span class=&quot;font-label-bold text-label-bold uppercase tracking-[0.2em] text-primary&quot;&gt;02 — Identity&lt;/span&gt;
+&lt;h2 class=&quot;font-headline-lg-mobile text-headline-lg-mobile uppercase leading-tight&quot;&gt;The Roots of Prishtina.&lt;/h2&gt;
+&lt;div class=&quot;flex flex-col gap-12&quot;&gt;
+&lt;div class=&quot;border-l border-outline pl-base&quot;&gt;
+&lt;p class=&quot;font-body-lg text-body-lg text-on-surface leading-relaxed&quot;&gt;
+                            Born in the brutalist landscapes of the capital, PRIHILL is a dialogue between tradition and the fast-paced evolution of Kosovar youth.
+                        &lt;/p&gt;
+&lt;/div&gt;
+&lt;div class=&quot;grid grid-cols-2 gap-4&quot;&gt;
+&lt;div class=&quot;flex flex-col gap-2&quot;&gt;
+&lt;span class=&quot;font-headline-md text-headline-md font-bold&quot;&gt;199X&lt;/span&gt;
+&lt;span class=&quot;font-label-sm text-label-sm uppercase text-on-surface-variant&quot;&gt;Origin Era&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex flex-col gap-2&quot;&gt;
+&lt;span class=&quot;font-headline-md text-headline-md font-bold&quot;&gt;42.66°N&lt;/span&gt;
+&lt;span class=&quot;font-label-sm text-label-sm uppercase text-on-surface-variant&quot;&gt;Coordinates&lt;/span&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;aspect-video w-full overflow-hidden border border-outline-variant&quot;&gt;
+&lt;img class=&quot;w-full h-full object-cover grayscale&quot; data-alt=&quot;A cinematic architectural shot of a brutalist concrete building against a stark, high-contrast sky. The image captures the raw, structural energy of Prishtina's urban landscape. The lighting is dramatic, highlighting the texture of the weathered concrete and reinforcing the brand's 'editorial-to-product' pipeline aesthetic.&quot; src=&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuDSjkgjARM5864m2zpDFA1zzi_chkgB_1WunNoCy8fK8tlMFtVHlsFWvC-jXk0lYLbS53tdyNKTkhFx6-HB9d6r9XMXL2luv0nt-Z_pCRUSFDxmGm9Uo3A2Xg0vJSdl-VPFJk-SDZ3iR-QWaK1ARJy225wzyMYe4RR1gz1Ds9OlGIEyNBcf9T7AjdoEc_Qnbpe5zBi1I-jDG9JOH2nXRM94mXySwFAF74ZEIATiP3fB7v-TxFJAxNTYFoefIy2jne1VJVxspuouUi8&quot;/&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;mt-4&quot;&gt;
+&lt;button class=&quot;flex items-center gap-2 font-label-bold text-label-bold uppercase border-b border-primary py-1 group&quot;&gt;
+                        Discover Our Philosophy
+                        &lt;span class=&quot;material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform&quot;&gt;arrow_forward&lt;/span&gt;
+&lt;/button&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;!-- Newsletter Sub-section (Minimalist Chip style) --&gt;
+&lt;section class=&quot;px-margin-mobile py-section-gap flex flex-col items-center text-center gap-6&quot;&gt;
+&lt;h3 class=&quot;font-headline-md text-headline-md uppercase&quot;&gt;Stay Informed&lt;/h3&gt;
+&lt;p class=&quot;font-body-md text-body-md text-on-surface-variant max-w-[80%]&quot;&gt;Be the first to know about secret drops and underground events.&lt;/p&gt;
+&lt;div class=&quot;w-full flex flex-col gap-base&quot;&gt;
+&lt;input class=&quot;w-full bg-transparent border-b border-outline-variant focus:border-on-background outline-none py-4 font-label-bold text-label-bold text-center placeholder:text-outline&quot; placeholder=&quot;ENTER EMAIL ADDRESS&quot; type=&quot;email&quot;/&gt;
+&lt;button class=&quot;font-label-bold text-label-bold uppercase py-4 border border-outline hover:bg-on-background hover:text-background transition-all duration-300&quot;&gt;Join the Collective&lt;/button&gt;
+&lt;/div&gt;
+&lt;/section&gt;
+&lt;/main&gt;
+&lt;!-- Footer --&gt;
+&lt;footer class=&quot;w-full bg-surface-container-lowest border-t border-outline-variant&quot;&gt;
+&lt;div class=&quot;flex flex-col justify-between items-start px-margin-mobile py-margin-mobile w-full gap-gutter&quot;&gt;
+&lt;h2 class=&quot;font-headline-md text-headline-md font-bold text-on-surface uppercase tracking-tighter&quot;&gt;PRIHILL&lt;/h2&gt;
+&lt;div class=&quot;grid grid-cols-2 w-full gap-8 mt-4&quot;&gt;
+&lt;div class=&quot;flex flex-col gap-2&quot;&gt;
+&lt;span class=&quot;font-label-bold text-label-bold text-primary mb-2&quot;&gt;Social&lt;/span&gt;
+&lt;a class=&quot;font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors&quot; href=&quot;#&quot;&gt;Instagram&lt;/a&gt;
+&lt;a class=&quot;font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors&quot; href=&quot;#&quot;&gt;TikTok&lt;/a&gt;
+&lt;/div&gt;
+&lt;div class=&quot;flex flex-col gap-2&quot;&gt;
+&lt;span class=&quot;font-label-bold text-label-bold text-primary mb-2&quot;&gt;Support&lt;/span&gt;
+&lt;a class=&quot;font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors&quot; href=&quot;#&quot;&gt;Shipping&lt;/a&gt;
+&lt;a class=&quot;font-body-md text-body-md text-on-surface-variant hover:text-on-surface transition-colors&quot; href=&quot;#&quot;&gt;Terms&lt;/a&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div class=&quot;mt-margin-mobile border-t border-outline-variant/30 pt-4 w-full&quot;&gt;
+&lt;p class=&quot;font-label-sm text-label-sm text-on-surface-variant/60 tracking-widest uppercase&quot;&gt;© 2024 PRIHILL. URBAN AUTHENTICITY.&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/footer&gt;
+&lt;!-- Bottom Nav Shell (Mobile Perspective) --&gt;
+&lt;nav class=&quot;fixed bottom-0 left-0 w-full bg-background/80 backdrop-blur-xl border-t border-outline-variant/20 z-[60] md:hidden&quot;&gt;
+&lt;div class=&quot;flex justify-around items-center h-16&quot;&gt;
+&lt;a class=&quot;flex flex-col items-center justify-center gap-1 text-primary border-t-2 border-primary pt-1&quot; href=&quot;#&quot;&gt;
+&lt;span class=&quot;material-symbols-outlined&quot; style=&quot;font-variation-settings: 'FILL' 1;&quot;&gt;home&lt;/span&gt;
+&lt;span class=&quot;text-[10px] font-label-bold uppercase&quot;&gt;Home&lt;/span&gt;
+&lt;/a&gt;
+&lt;a class=&quot;flex flex-col items-center justify-center gap-1 text-on-surface-variant&quot; href=&quot;#&quot;&gt;
+&lt;span class=&quot;material-symbols-outlined&quot;&gt;search&lt;/span&gt;
+&lt;span class=&quot;text-[10px] font-label-bold uppercase&quot;&gt;Explore&lt;/span&gt;
+&lt;/a&gt;
+&lt;a class=&quot;flex flex-col items-center justify-center gap-1 text-on-surface-variant&quot; href=&quot;#&quot;&gt;
+&lt;span class=&quot;material-symbols-outlined&quot;&gt;grid_view&lt;/span&gt;
+&lt;span class=&quot;text-[10px] font-label-bold uppercase&quot;&gt;Drops&lt;/span&gt;
+&lt;/a&gt;
+&lt;a class=&quot;flex flex-col items-center justify-center gap-1 text-on-surface-variant&quot; href=&quot;#&quot;&gt;
+&lt;span class=&quot;material-symbols-outlined&quot;&gt;favorite&lt;/span&gt;
+&lt;span class=&quot;text-[10px] font-label-bold uppercase&quot;&gt;Saved&lt;/span&gt;
+&lt;/a&gt;
+&lt;/div&gt;
+&lt;/nav&gt;
+&lt;div class=&quot;h-16 md:hidden&quot;&gt;&lt;/div&gt; &lt;!-- Spacer for bottom nav --&gt;
+&lt;script&gt;
+        // Subtle scroll parallax for hero image
+        window.addEventListener('scroll', () =&gt; {
+            const heroImage = document.querySelector('section img');
+            const scrollValue = window.scrollY;
+            if (scrollValue &lt; window.innerHeight) {
+                heroImage.style.transform = `translateY(${scrollValue * 0.3}px)`;
+            }
+        });
+
+        // Click interaction for active state on bottom nav
+        const navItems = document.querySelectorAll('nav a');
+        navItems.forEach(item =&gt; {
+            item.addEventListener('click', (e) =&gt; {
+                navItems.forEach(i =&gt; {
+                    i.classList.remove('text-primary', 'border-t-2', 'border-primary', 'pt-1');
+                    i.classList.add('text-on-surface-variant');
+                    i.querySelector('span').style.fontVariationSettings = &quot;'FILL' 0&quot;;
+                });
+                item.classList.add('text-primary', 'border-t-2', 'border-primary', 'pt-1');
+                item.classList.remove('text-on-surface-variant');
+                item.querySelector('span').style.fontVariationSettings = &quot;'FILL' 1&quot;;
+            });
+        });
+    &lt;/script&gt;
+&lt;/body&gt;&lt;/html&gt;</pre>
+</body>
+</html>
